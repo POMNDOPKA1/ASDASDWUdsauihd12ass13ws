@@ -1,0 +1,65 @@
+{
+  "5745932194": {
+    "nickname": "fiwtili",
+    "age": 14,
+    "device": "ПК",
+    "role": "Работник аэропорта",
+    "experience": 1523,
+    "english": "Средний",
+    "status": "принято"
+  },
+  "1467604157": {
+    "nickname": "Sko_t1",
+    "age": 13,
+    "device": "ПК",
+    "role": "Пилот",
+    "experience": 291,
+    "english": "Средний",
+    "status": "принято"
+  },
+  "1414231680": {
+    "nickname": "sashabrawlerr",
+    "age": 13,
+    "device": "ПК",
+    "role": "Пилот",
+    "experience": 390,
+    "english": "Средний",
+    "status": "принято"
+  },
+  "7371539589": {
+    "nickname": "lol_guy691",
+    "age": 15,
+    "device": "ПК",
+    "role": "Наземная служба",
+    "experience": 70,
+    "english": "Базовый",
+    "status": "принято"
+  },
+  "5798132210": {
+    "nickname": "Chubrik_671",
+    "age": 13,
+    "device": "ПК",
+    "role": "2й пилот",
+    "experience": 400,
+    "english": "Средний",
+    "status": "принято"
+  },
+  "8294173573": {
+    "nickname": "DANYA_k31",
+    "age": 12,
+    "device": "Телефон",
+    "role": "Пилот",
+    "experience": 249,
+    "english": "Базовый",
+    "status": "принято"
+  },
+  "6264441302": {
+    "nickname": "Dmitri12245",
+    "age": 12,
+    "device": "ПК",
+    "role": "2й пилот",
+    "experience": 150,
+    "english": "Базовый",
+    "status": "принято"
+  }
+}
